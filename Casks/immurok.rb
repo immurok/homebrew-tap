@@ -1,6 +1,6 @@
 cask "immurok" do
-  version "1.6.15"
-  sha256 "6d47c634373c79081ee9b50129747eae2f2a8c67ac3edf15a9fa991211dde8ee"
+  version "1.6.16"
+  sha256 "41c542b17047325d9f60ebb2a71b38a8988de8eb1ffd3c673f3d59826a3efc0f"
 
   url "https://github.com/immurok/app-macos/releases/download/v#{version}/immurok-#{version}.pkg"
   name "immurok"
